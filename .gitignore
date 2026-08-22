@@ -1,0 +1,20 @@
+# Never commit a live game installation or Wine prefix.
+Games/
+Prefix/
+*.prefix/
+*.pfx/
+
+# Local launcher state and diagnostics may contain account data.
+**/ashita.ini
+**/ashita-*.ini
+**/logs/
+**/*.log
+**/config/boot/
+Backup/
+config/horizonxi.conf
+
+# Python and editor artifacts.
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

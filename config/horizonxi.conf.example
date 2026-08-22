@@ -1,0 +1,15 @@
+# Copy this file to config/horizonxi.conf and edit only the paths you need.
+# The installer expands ~ and environment variables in path values.
+
+[paths]
+horizon_root = ~/Games/HorizonXI
+prefix_root =
+game_root =
+launcher_root =
+steam_root = ~/.local/share/Steam
+proton =
+
+[options]
+# auto selects the offline queue fallback only when the launcher API cannot
+# be reached. Set true or false to force a choice.
+offline_queue = auto
